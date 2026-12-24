@@ -5,11 +5,12 @@ library(openxlsx2)
 
 
 # ---- 1. FILE PATHS & SETTINGS ----
-path_raw           <- "02_raw_data/2025_PIE_TDP_WATERSHEDS_ID_RERUN_RAW.csv"
-path_template_file <- "00_templates/00_practice_TDP_template.xlsx"
-path_saved_file    <- "04_tidy_data/00_practice_tidy.xlsx"
+# enter your file paths
+path_raw           <- ""
+path_template_file <- ""
+path_saved_file    <- ""
 
-survey_name <- "2025 PIE WatershedsJuly to Nov ID TDP"      # goes in Data!B2
+survey_name <- ""      # goes in Data!B2
 
 # goes in Data!B4. NULL = read the name from the raw file (the "Analyst:" line, B7 in the CSV).
 # To set it by hand, type the name instead, e.g. analyst <- "Rachel Einecker"
